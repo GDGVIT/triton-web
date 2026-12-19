@@ -206,5 +206,6 @@ export const redirect = {
   'systemdesign-blog': 'https://medium.com/gdg-vit/hogwarts-has-a-surveillance-problem-b10ec9f12448',
   'wildcard-entry' : 'https://forms.gle/mS2xjJchprwwZbFU7',
   'tea-blog' : 'https://medium.com/gdg-vit/dad-called-me-a-failure-i-built-his-replacement-instead-d921723630d0',
-  'bgp-blog' : 'https://medium.com/gdg-vit/bgp-knows-where-the-body-is-50b561895f41'
+  'bgp-blog' : 'https://medium.com/gdg-vit/bgp-knows-where-the-body-is-50b561895f41',
+  'cyberdeck-blog' : 'https://medium.com/gdg-vit/how-meta-ruined-me-73fff894406b'
 }
